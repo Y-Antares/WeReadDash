@@ -2,10 +2,10 @@
   "user": {
     "name": "微信读书用户",
     "avatar": "https://v1.hitokoto.cn/favicon.ico",
-    "readingDays": 29,
+    "readingDays": 31,
     "totalReadingTimeMinutes": 0,
-    "completedBooksCount": 29,
-    "notesCount": 280
+    "completedBooksCount": 31,
+    "notesCount": 309
   },
   "weeklyTrend": [],
   "heatmap": [],
@@ -17,8 +17,28 @@
       "cover": "https://cdn.weread.qq.com/weread/cover/31/YueWen_35281084/t6_YueWen_35281084.jpg",
       "progress": 0,
       "category": "未分类",
-      "noteCount": 22,
-      "reviewCount": 3
+      "noteCount": 45,
+      "reviewCount": 6
+    },
+    {
+      "id": "3300228145",
+      "title": "西西弗神话（名家译、深度注释、人物关系图）给自己找一个站着把日子过下去的理由",
+      "author": "[法]阿尔贝·加缪",
+      "cover": "https://cdn.weread.qq.com/weread/cover/66/cpplatform_uba6wwhzpctxe3eyf7xujf/t6_cpplatform_uba6wwhzpctxe3eyf7xujf1787915756.jpg",
+      "progress": 0,
+      "category": "未分类",
+      "noteCount": 2,
+      "reviewCount": 0
+    },
+    {
+      "id": "24924979",
+      "title": "雷蒙德·钱德勒典藏版全集（共十册）",
+      "author": "雷蒙德·钱德勒",
+      "cover": "https://cdn.weread.qq.com/weread/cover/14/YueWen_24924979/t6_YueWen_24924979.jpg",
+      "progress": 0,
+      "category": "未分类",
+      "noteCount": 4,
+      "reviewCount": 0
     },
     {
       "id": "3300035751",
@@ -49,26 +69,6 @@
       "category": "未分类",
       "noteCount": 31,
       "reviewCount": 5
-    },
-    {
-      "id": "41100356",
-      "title": "挽救计划（同名电影原著）",
-      "author": "[美]安迪·威尔",
-      "cover": "https://cdn.weread.qq.com/weread/cover/0/yuewen_41100356/t6_yuewen_411003561772520377.jpg",
-      "progress": 0,
-      "category": "未分类",
-      "noteCount": 55,
-      "reviewCount": 29
-    },
-    {
-      "id": "857863",
-      "title": "献给阿尔吉侬的花束",
-      "author": "丹尼尔·凯斯",
-      "cover": "https://cdn.weread.qq.com/weread/cover/11/yuewen_857863/t6_yuewen_8578631681827306.jpg",
-      "progress": 0,
-      "category": "未分类",
-      "noteCount": 57,
-      "reviewCount": 30
     }
   ]
 }
